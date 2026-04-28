@@ -1,0 +1,314 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-TW"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;臨床芳療 - BPSD 應用課程&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 3px solid #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 40px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>header h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>header h2 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 20px 0 0 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 900;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 800px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>section {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h3 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 5px solid #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-left: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.review-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.review-card b {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Quiz Styles */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#quiz-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 300px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.question-page {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.question-page.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.option-btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 10px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.option-btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.feedback {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px dashed #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#next-btn, #start-quiz-btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#score-page {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-big {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 900;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.pass { color: #000000; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.fail { color: #000000; text-decoration: underline; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 600px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>header h2 { font-size: 1.2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.container { padding: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;What is beauty?! Aromatherapy School&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;臨床芳療：失智症行為精神症狀 (BPSD) 之應用&lt;/h2&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="review-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;Part I. 課程核心複習&lt;/h3&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="review-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;1. 理解 BPSD 的本質&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>BPSD 不僅是認知的退化，更是情緒（Psychological）與異常行為（Behavioral）的結合 [cite: 6]。它往往源於患者未滿足的需求，如對社交、情感認同或生理不適的表達 [cite: 95]。</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="review-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;2. 非藥物干預的優先權&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>非藥物療法（如芳療、音樂、懷舊治療）被視為第一線療法，在控制輕微症狀方面比藥物更有效，且能降低照護者的心理壓力與經濟負擔 [cite: 70, 110]。</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="review-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;3. 精油的臨床路徑與機制&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>* **嗅覺路徑：** 分子透過嗅覺球傳遞信號至邊緣系統（情緒控制中心），促使大腦釋放血清素與內啡肽，達到鎮靜效果 [cite: 198, 205, 209]。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>* **經皮吸收路徑：** 針對嗅覺功能障礙的重度患者，透過奈米技術（如 NanoBEO）可控制釋放，並透過體循環到達腦部，發揮持久的抗躁動與鎮痛作用 [cite: 442, 445]。</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="review-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;4. 臨床重點精油&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>* **薰衣草 (Lavender)：** 顯著改善易怒、衝動等情緒高漲型症狀，但對妄想、幻覺等認知缺陷型效果較不突出 [cite: 222, 231]。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>* **佛手柑 (Bergamot)：** 具強大鎮痛與抗發炎作用。臨床建議使用「去呋喃香豆素」配方以避免光毒性 [cite: 453, 454]。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>* **雪松 (Cedar)：** 研究顯示雪松氣味能對失智長者的焦慮與易怒情緒產生正面影響 [cite: 318, 354]。</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="review-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;5. 安全守則&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>必須排除對特定氣味過敏、蠶豆症（G6PD）、癲癇、低血壓或氣喘惡化風險。操作時應遵循 ABC 原則：釐清行為的前因（Antecedent）與後果（Consequence） [cite: 101, 156, 157]。</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="start-quiz-btn"&gt;開始 30 題邏輯測驗&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="quiz-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="question-content"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="feedback-area" class="feedback"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="next-btn" style="display:none;"&gt;下一題&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="score-page"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;測驗結束&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="score-big" id="final-score"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p id="result-text"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="location.reload()"&gt;重新測驗&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const questions = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "根據『未滿足需求理論』，當晚期失智患者大聲喊叫時，芳療師應如何思考？", a: ["患者大腦完全損壞，無意義行為", "這可能是患者無法表達的情感或社交需求", "應該立即使用最強效的鎮靜藥物"], correct: 1, explanation: "未滿足需求理論認為患者因無法語言表達，會透過行為反映社交或情感需求 [cite: 95]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "為什麼在 BPSD 治療中，非藥物干預（如芳療）被列為第一線？", a: ["因為藥物治療對所有症狀都無效", "藥物副作用多且療效有限，尤其在輕微症狀下，非藥物更有效", "因為芳療成本比藥物昂貴"], correct: 1, explanation: "精神類藥物對 BPSD 療效有限且副作用多（如中風風險），非藥物治療在輕微症狀上更具優勢 [cite: 70, 117]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "薰衣草精油對哪一種類型的 BPSD 症狀改善效果最明顯？", a: ["認知缺陷型（如妄想、幻覺）", "情緒高漲型（如易怒、衝動）", "生理退化型（如食慾、睡眠）"], correct: 1, explanation: "數據顯示薰衣草對於易怒、衝動等情緒症狀有顯著緩解，但對認知缺陷型效果不突出 [cite: 222, 231]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "對於已經出現『嗅覺功能障礙』的重度失智患者，哪種芳療遞送方式邏輯上較合理？", a: ["單純室內擴香", "經皮吸收乳膏（如奈米載體技術）", "使用更濃縮的噴霧讓患者聞"], correct: 1, explanation: "重度患者常有嗅覺障礙，經皮吸收可繞過嗅覺路徑，透過體循環傳遞活性成分 [cite: 442, 445]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "使用佛手柑精油進行臨床芳療時，為何強調要『去呋喃香豆素』？", a: ["為了增加香氣濃度", "為了消除光毒性安全風險", "為了降低成本"], correct: 1, explanation: "呋喃香豆素會誘發光毒性，去除後可保留藥理特性且更安全 [cite: 454]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "在 ABC 原則中，『A』（Antecedent）代表什麼意義？", a: ["患者的行為後果", "引發異常行為的前因或情境", "治療後的評估數據"], correct: 1, explanation: "A 代表前因（Antecedent），即找出引發該行為的環境或生理因素 [cite: 101]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "為何蠶豆症（G6PD 缺乏症）患者在排除標準內？", a: ["精油可能誘發溶血風險", "精油會導致皮膚變色", "精油會讓藥物失效"], correct: 0, explanation: "特定精油成分可能誘發蠶豆症患者溶血，故不適用 [cite: 161]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "研究指出，現場音樂比預錄音樂更能提升患者幸福感，這反映了芳療實務中哪種特質的重要性？", a: ["設備的昂貴程度", "人的互動與情感參與感", "音量的分貝大小"], correct: 1, explanation: "現場音樂能提升聽者的參與度與興奮度，強調了照護互動的價值 [cite: 80]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "對於出現情緒高漲（Elation/Euphoria）的患者，精油介入的機轉主要是調節哪類系統？", a: ["消化系統", "邊緣系統與下視丘", "骨骼肌肉系統"], correct: 1, explanation: "氣味分子進入鼻腔後，信號到達邊緣系統與下視丘，這是大腦的情緒控制中心 [cite: 205]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "若患者出現『遊蕩』或『重複發問』，藥物治療通常效果如何？", a: ["非常有效", "很少對藥物治療有效，建議採非藥物干預", "必須合併抗精神病藥物"], correct: 1, explanation: "遊蕩與重複發問等症狀很少對藥物有效，非藥物干預是更佳選擇 [cite: 118]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "NanoBEO 技術在臨床上解決了精油的哪項物理特性問題？", a: ["氣味太好聞的問題", "極易揮發與氧化的穩定性問題", "價格波動問題"], correct: 1, explanation: "奈米載體能包裹精油，防止其揮發與氧化，提升生物可用率 [cite: 443, 445]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "失智症患者常懷疑『東西被偷』，其背後可能的心理解釋為何？", a: ["患者生性多疑", "無法記住物品確切位置的認知遺忘", "這是不治之症的必然反應"], correct: 1, explanation: "妄想（如懷疑被偷）通常是因患者無法記住常用物品的位置所致 [cite: 19]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "臨床研究中，為何將『近期接受過芳療』的人排除？", a: ["怕患者太愛精油", "避免之前的治療干擾實驗數據的純淨度", "精油太貴無法負擔"], correct: 1, explanation: "為了確保實驗結果不受先前干預的殘留影響 [cite: 173]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "根據『壓力閾值模型』，失智患者出現不當行為的原因是？", a: ["故意的破壞行為", "應對壓力的能力降低，導致閾值崩潰", "單純的肌肉痙攣"], correct: 1, explanation: "失智會降低抗壓能力，壓力過大時會出現不當行為 [cite: 96]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "為什麼照護者接受教育訓練能減少 BPSD 的負面影響？", a: ["能學會如何強制約束患者", "能降低照護壓力並改善雙方社交關係", "能學會如何開立藥物處方"], correct: 1, explanation: "照護者教育能減少自身壓力，進而改善與患者的社交品質 [cite: 317]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "精油中的 Linalool（芳香醇）成分主要藥理作用為何？", a: ["增加皮膚美白", "調節神經興奮性，減輕病理性疼痛", "促進肌肉肥大"], correct: 1, explanation: "Linalool 能調節神經興奮性，幫助減輕痛感 [cite: 456]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "在為患者操作芳療時，照護者也會不經意吸入，這會產生什麼效果？", a: ["對照護者沒有任何影響", "透過邊緣系統對照護者產生正向心理效應", "會讓照護者產生幻覺"], correct: 1, explanation: "操作過程中的吸入也會對照護者產生鎮靜放鬆的正面效應 [cite: 316]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "為什麼臨床試驗中會使用 OSIT-J 測試（嗅覺測試）？", a: ["測試患者的智商", "確保受試者對嗅覺刺激有相似的反應基礎", "測試患者的視力"], correct: 1, explanation: "嗅覺測試可確保實驗組對精油的反應是基於嗅覺路徑的有效性 [cite: 333]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "對於有癲癇病史的失智患者，使用精油需特別謹慎的原因？", a: ["精油會導致皮膚過敏", "精油可能改變腦部神經發作的閾值", "精油會增加食慾"], correct: 1, explanation: "癲癇患者腦部神經不穩，精油可能改變發作閾值，需嚴格評估 [cite: 169, 175]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "佛手柑中的 Limonene（檸檬烯）在神經科學上的潛力為何？", a: ["增加血管壓力", "促進自噬作用，幫大腦清掉受損神經細胞", "增加血糖含量"], correct: 1, explanation: "Limonene 具有誘導自噬的潛力，有助於降低神經發炎 [cite: 457, 458]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "針對失智長者，每日進行『一對一』的有意義活動，效果等同於？", a: ["單純服用止痛藥", "家庭自製錄像帶的語言干擾效果", "不需要任何治療"], correct: 1, explanation: "根據興趣設計的一對一互動能有效減少言語干擾行為 [cite: 87]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "長期使用抗精神病藥物治療 BPSD，其最嚴重的風險為何？", a: ["食慾增加", "死亡與中風風險增加", "頭髮變白"], correct: 1, explanation: "抗精神病藥物（如 Risperidone）會增加 1.6-1.7 倍的死亡與中風風險 [cite: 122, 127]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "對於呼吸道敏感（如氣喘）的長者，薰衣草精油可能有哪些副作用？", a: ["增加身高", "刺激呼吸道或使血壓更低", "讓眼睛更亮"], correct: 1, explanation: "薰衣草具鎮靜作用，但也可能刺激呼吸道或降低血壓 [cite: 162]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "在進行芳療干預前，醫護人員應優先評估什麼？", a: ["患者的經濟狀況", "找出可能引起生理不適的原因（如尿道感染、便秘）", "患者的穿著風格"], correct: 1, explanation: "生理不適常是 BPSD 的誘因，應先排除生理問題 [cite: 59]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "研究顯示，雪松氣味主要改善 NPI 量表中的哪些項目？", a: ["食慾與體重", "焦慮、易怒與躁動", "行走能力"], correct: 1, explanation: "實驗結果顯示雪松顯著改善了焦慮、易怒與躁動指標 [cite: 363, 400, 401]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "為什麼在某些臨床實驗中，芳療對『認知功能』沒有顯著提升？", a: ["因為精油完全沒用", "芳療主要作用於情緒與行為調節，而非修復受損的腦組織認知功能", "因為實驗時間太長"], correct: 1, explanation: "芳療多能改善情緒行為（BPSD），但對認知評估（如 ADAS-cog）往往無顯著改變 [cite: 437]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "芳療實驗中，『3週』的干預時間通常被認為？", a: ["太長了", "可能太短，居家干預通常需 4-6 個月才有顯著成效", "最完美的時間"], correct: 1, explanation: "較短的研究（如 3 週）可能樣本量不足或時間不夠偵測實際效應 [cite: 308]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "為什麼高質量的臨床實驗需要『無味配方』作為安慰劑？", a: ["為了節省經費", "為了進行充分的雙盲試驗，避免氣味干擾判斷", "為了讓患者不發現"], correct: 1, explanation: "精油氣味明顯，研發無味奈米乳膏有助於進行雙盲對照研究 [cite: 447]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "BPSD 對照護者最大的經濟威脅來源是？", a: ["買精油的錢", "患者過早入住養老機構及長期照護成本增加", "買衣服的錢"], correct: 1, explanation: "BPSD 是導致患者過早入住機構的主因，增加龐大經濟負擔 [cite: 34, 37]。" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ q: "臨床芳療師在制定計畫時，若遇到症狀無效，下一步應？", a: ["直接放棄", "持續評估並調整計畫，預先考慮備選方案", "叫照護者忍耐"], correct: 1, explanation: "芳療需持續評估並隨時根據反應調整備選方案 [cite: 105, 106]。" }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentQuestion = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let answered = false;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const startBtn = document.getElementById('start-quiz-btn');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const reviewSec = document.getElementById('review-section');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const quizContainer = document.getElementById('quiz-container');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const questionContent = document.getElementById('question-content');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const feedbackArea = document.getElementById('feedback-area');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const nextBtn = document.getElementById('next-btn');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>startBtn.onclick = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>reviewSec.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>quizContainer.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>showQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showQuestion() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>answered = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>feedbackArea.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nextBtn.style.display = 'none';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const qData = questions[currentQuestion];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let html = `&lt;h4&gt;第 ${currentQuestion + 1} 題 / 共 30 題&lt;/h4&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>html += `&lt;p style="font-size:1.2rem; font-weight:bold;"&gt;${qData.q}&lt;/p&gt;`;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>qData.a.forEach((opt, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>html += `&lt;button class="option-btn" onclick="checkAnswer(${index})"&gt;${opt}&lt;/button&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>questionContent.innerHTML = html;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.checkAnswer = (idx) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(answered) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>answered = true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const qData = questions[currentQuestion];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const btns = document.querySelectorAll('.option-btn');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>feedbackArea.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(idx === qData.correct) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>score++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackArea.innerHTML = `&lt;b&gt;✓ 正確&lt;/b&gt;&lt;br&gt;${qData.explanation}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btns[idx].style.background = "#000000";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btns[idx].style.color = "#ffffff";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackArea.innerHTML = `&lt;b&gt;❌ 錯誤&lt;/b&gt;&lt;br&gt;正確答案是：${qData.a[qData.correct]}&lt;br&gt;${qData.explanation}`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btns[idx].style.textDecoration = "line-through";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>nextBtn.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>nextBtn.onclick = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentQuestion++;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(currentQuestion &lt; questions.length) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showScore();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function showScore() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>questionContent.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>feedbackArea.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nextBtn.style.display = 'none';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const scorePage = document.getElementById('score-page');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const finalScore = document.getElementById('final-score');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const resultText = document.getElementById('result-text');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>scorePage.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const finalVal = Math.round((score / questions.length) * 100);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>finalScore.innerText = finalVal;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(finalVal &gt;= 75) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalScore.className = 'score-big pass';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>resultText.innerHTML = "恭喜合格！您已掌握 BPSD 臨床芳療的核心邏輯。";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalScore.className = 'score-big fail';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>resultText.innerHTML = "未達 75 分及格標準。建議重新閱讀複習內容後再測驗一次。";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
